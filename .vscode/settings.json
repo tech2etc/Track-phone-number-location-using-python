@@ -1,0 +1,23 @@
+{
+    "cSpell.words": [
+        "bootstyle",
+        "dateutil",
+        "dotenv",
+        "geocoder",
+        "geopy",
+        "mylocation",
+        "opencage",
+        "padx",
+        "pady",
+        "pepnumber",
+        "phonemumbers",
+        "phonenumbers",
+        "pyperclip",
+        "streamlit",
+        "textvariable",
+        "themename",
+        "ttkbootstrap"
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.pythonProjects": []
+}

@@ -1,0 +1,12 @@
+phonenumbers
+opencage
+folium
+geopy
+python-dotenv
+python-dateutil
+ttkbootstrap
+pyperclip
+requests
+streamlit
+streamlit-folium
+pandas
